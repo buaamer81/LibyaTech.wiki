@@ -1,4 +1,29 @@
-<html><head></head><body><h1>خطة تأسيس شركة حلول ذكاء اصطناعي في ليبيا</h1>
+<html><head></head><body>&lt;style&gt;
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+table {
+  direction: rtl;
+  text-align: right;
+}
+
+ul, ol {
+  padding-right: 20px;
+  padding-left: 0;
+}
+
+blockquote {
+  border-right: 4px solid #ddd;
+  border-left: none;
+  padding-right: 15px;
+  padding-left: 0;
+}
+&lt;/style&gt;
+&lt;div dir="rtl" lang="ar"&gt;
+<h1>خطة تأسيس شركة حلول ذكاء اصطناعي في ليبيا</h1>
 <h2>جدول المحتويات</h2>
 <ol>
 <li><a href="https://claude.ai/chat/d64a53bb-d308-402e-a998-818830da5aed#%D9%86%D8%B8%D8%B1%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9">نظرة عامة</a></li>
@@ -166,7 +191,35 @@
 <hr>
 &lt;div align="center"&gt;
 <p><strong>🚀 ابدأ رحلتك نحو بناء مستقبل الذكاء الاصطناعي في ليبيا</strong></p>
-&lt;/div&gt;</body></html># خطة تأسيس شركة حلول ذكاء اصطناعي في ليبيا
+&lt;/div&gt;
+&lt;/div&gt;</body></html><style>
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+table {
+  direction: rtl;
+  text-align: right;
+}
+
+ul, ol {
+  padding-right: 20px;
+  padding-left: 0;
+}
+
+blockquote {
+  border-right: 4px solid #ddd;
+  border-left: none;
+  padding-right: 15px;
+  padding-left: 0;
+}
+</style>
+
+<div dir="rtl" lang="ar">
+
+# خطة تأسيس شركة حلول ذكاء اصطناعي في ليبيا
 
 ## جدول المحتويات
 
@@ -842,5 +895,7 @@
 <div align="center">
 
 **🚀 ابدأ رحلتك نحو بناء مستقبل الذكاء الاصطناعي في ليبيا**
+
+</div>
 
 </div>
